@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| DomainRandomization | M01 perception.detection | supervised | from_scratch | pass | 0.591 mean over 8 seeds (range 0.561 - 0.635) |
+| DomainRandomization | M01 perception.detection | supervised | from_scratch | pass | 0.579 mean over 11 seeds (range 0.499 - 0.635) |
 
 ## Method
 
@@ -28,6 +28,9 @@ Paper: Tobin et al., Domain Randomization for Transferring Deep Neural Networks 
 | dr_rand_s782 | 782 | pass | mAP50_FL36_36cls | 0.589 | 7.359 -> 0.937 | 0.86 | map50_fl36c=0.014, sec_per_epoch=102.900, peak_vram_gb=0.840, params=14434489 |
 | dr_rand_s783 | 783 | pass | mAP50_FL36_36cls | 0.611 | 7.628 -> 0.931 | 0.86 | map50_fl36c=0.000, sec_per_epoch=102.600, peak_vram_gb=0.840, params=14434489 |
 | dr_rand_s784 | 784 | pass | mAP50_FL36_36cls | 0.573 | 8.563 -> 0.961 | 0.86 | map50_fl36c=0.000, sec_per_epoch=102.500, peak_vram_gb=0.840, params=14434489 |
+| dr_rand_s785 | 785 | pass | mAP50_FL36_36cls | 0.499 | 7.484 -> 1.015 | 0.88 | map50_fl36c=0.000, sec_per_epoch=104.200, peak_vram_gb=0.840, params=14434489 |
+| dr_rand_s786 | 786 | pass | mAP50_FL36_36cls | 0.566 | 7.850 -> 0.951 | 0.88 | map50_fl36c=0.000, sec_per_epoch=104.300, peak_vram_gb=0.840, params=14434489 |
+| dr_rand_s787 | 787 | pass | mAP50_FL36_36cls | 0.577 | 7.688 -> 0.949 | 0.87 | map50_fl36c=0.000, sec_per_epoch=103.500, peak_vram_gb=0.840, params=14434489 |
 
 Reference - fp32 reference:
 
@@ -41,6 +44,9 @@ Reference - fp32 reference:
 | base_fp32_s782 | 782 | pass | mAP50_FL36_36cls | 0.568 | 7.293 -> 0.925 | 0.84 | sec_per_epoch=100.500, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s783 | 783 | pass | mAP50_FL36_36cls | 0.601 | 7.605 -> 0.879 | 0.84 | sec_per_epoch=100.400, peak_vram_gb=0.840, params=14434489 |
 | base_fp32_s784 | 784 | pass | mAP50_FL36_36cls | 0.605 | 8.330 -> 0.880 | 0.85 | sec_per_epoch=100.900, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s785 | 785 | pass | mAP50_FL36_36cls | 0.450 | 7.577 -> 1.039 | 0.87 | sec_per_epoch=103.300, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s786 | 786 | pass | mAP50_FL36_36cls | 0.610 | 7.803 -> 0.861 | 0.86 | sec_per_epoch=102.300, peak_vram_gb=0.840, params=14434489 |
+| base_fp32_s787 | 787 | pass | mAP50_FL36_36cls | 0.588 | 7.635 -> 0.921 | 0.85 | sec_per_epoch=101.900, peak_vram_gb=0.840, params=14434489 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
